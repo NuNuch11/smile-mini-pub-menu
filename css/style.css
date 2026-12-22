@@ -1,0 +1,251 @@
+
+/* ==============================
+   DIGITAL MENU - MAIN STYLES
+============================== */
+
+/* Google Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Battambang', 'Kantumruy Pro', sans-serif;
+    background-color: #faf8f4;
+    color: #29251f;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.menu-header {
+    background: linear-gradient(135deg, #49301f, #80532e);
+    color: #ffffff;
+    padding: 40px 15px;
+    border-radius: 0 0 28px 28px;
+}
+
+.restaurant-name {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.restaurant-subtitle {
+    font-size: 14px;
+    color: #f3e5d4;
+    margin-bottom: 0;
+}
+
+/* ==============================
+   MENU TITLE
+============================== */
+
+.menu-title {
+    font-size: 25px;
+    font-weight: 700;
+    color: #49301f;
+    margin-bottom: 10px;
+}
+
+.menu-description {
+    font-size: 14px;
+    color: #888078;
+}
+
+/* ==============================
+   SEARCH
+============================== */
+
+.search-section input {
+    height: 48px;
+    border: 1px solid #e5ded5;
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-family: inherit;
+    background-color: #ffffff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+.search-section input:focus {
+    border-color: #a87543;
+    box-shadow: 0 0 0 3px rgba(168, 117, 67, 0.12);
+    outline: none;
+}
+
+/* ==============================
+   CATEGORY BUTTONS
+============================== */
+
+.category-list {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 5px 0 12px;
+    scrollbar-width: none;
+}
+
+.category-list::-webkit-scrollbar {
+    display: none;
+}
+
+.category-btn {
+    flex-shrink: 0;
+    border: 1px solid #e5ded5;
+    background-color: #ffffff;
+    color: #66584a;
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    background-color: #79512f;
+    border-color: #79512f;
+    color: #ffffff;
+}
+
+/* ==============================
+   FOOD CARD
+============================== */
+
+.food-card {
+    height: 100%;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #eee8df;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-4px);
+}
+
+.food-image {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    display: block;
+}
+
+.food-info {
+    padding: 13px;
+}
+
+.food-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #49301f;
+    margin-bottom: 12px;
+    min-height: 30px;
+}
+
+/* ==============================
+   FOOD PRICES
+============================== */
+
+.food-prices {
+    border-top: 1px solid #f0ebe5;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+.price-label {
+    color: #82776c;
+}
+
+.price-value {
+    color: #a66a32;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.menu-footer {
+    margin-top: 40px;
+    padding: 30px 15px;
+    background-color: #49301f;
+    color: #ffffff;
+}
+
+.menu-footer h5 {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.menu-footer p {
+    color: #e8d9c9;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+/* ==============================
+   EMPTY MESSAGE
+============================== */
+
+#emptyMessage {
+    color: #887d72;
+    font-size: 14px;
+}
+
+/* ==============================
+   RESPONSIVE MOBILE
+============================== */
+
+@media (max-width: 576px) {
+
+    .menu-header {
+        padding: 30px 15px;
+    }
+
+    .restaurant-name {
+        font-size: 25px;
+    }
+
+    .menu-title {
+        font-size: 22px;
+    }
+
+    .food-image {
+        height: 125px;
+    }
+
+    .food-info {
+        padding: 10px;
+    }
+
+    .food-name {
+        font-size: 13px;
+    }
+
+    .price-item {
+        font-size: 11px;
+    }
+
+    .price-value {
+        font-size: 12px;
+    }
+}
